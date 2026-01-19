@@ -1,0 +1,26 @@
+{
+  "name": "risikoanalyse-workers",
+  "version": "0.1.0",
+  "description": "Zeebe workers for Risikoanalyse BPMN process (risk-analysis)",
+  "main": "worker.js",
+  "type": "module",
+  "scripts": {
+    "start": "node worker.js",
+    "dev" : "nodemon worker.js"
+  },
+  "keywords": [
+    "zeebe",
+    "camunda",
+    "worker",
+    "risk-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@camunda8/sdk": "^8.8.4",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
